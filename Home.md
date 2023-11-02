@@ -4,8 +4,8 @@
   * Essential Libraries Required
   * RF front-end Driver
   * NG-Scope Installation
-- Execution Instructions(https://github.com/YaxiongXiePrinceton/NG-Scope/wiki#execution-instructions)
-- Configuration(https://github.com/YaxiongXiePrinceton/NG-Scope/wiki#configuration)
+- [Execution Instructions](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki#execution-instructions)
+- [Configuration](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki#configuration)
 
 # Introduction
 
