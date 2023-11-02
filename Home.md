@@ -1,11 +1,11 @@
-- [Introduction](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki#introduction)
-- [Build Instructions](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki#build-instructions)
+- [Introduction](#introduction)
+- [Build Instructions](#build-instructions)
   * System Requirement
   * Essential Libraries Required
   * RF front-end Driver
   * NG-Scope Installation
-- [Execution Instructions](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki#execution-instructions)
-- [Configuration](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki#configuration)
+- [Execution Instructions](#execution-instructions)
+- [Configuration](#configuration)
 
 # Introduction
 
