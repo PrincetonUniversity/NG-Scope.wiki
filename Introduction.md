@@ -1,0 +1,1 @@
+NG-Scope is a free and open-source LTE control channel decoder developed by [PAWS group](https://paws.cs.princeton.edu/) at Princeton University.
