@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/Introduction)
-* Build Instructions
+* [Build Instructions](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/Build-Instructions)
   * System Requirement
   * Essential Libraries Required
   * RF front-end Driver
