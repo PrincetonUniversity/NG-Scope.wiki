@@ -1,0 +1,2 @@
+# System requirement
+We have tested NG-Scope on Ubuntu 16.04. To guarantee the performance, we strongly recommend installing NG-Scope on this version of Ubuntu. If you have tested on other versions of Ubuntu, please let us know.
