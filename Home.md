@@ -1,4 +1,4 @@
-- [Introduction]()
+- [Introduction](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki#introduction)
 - [Build Instructions]()
   * System Requirement
   * Essential Libraries Required
