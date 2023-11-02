@@ -1,1 +1,0 @@
-On Ubuntu 16.04, we can install the required libraries via the following command:
