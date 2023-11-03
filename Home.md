@@ -33,7 +33,7 @@ In conclusion, NG-Scope offers a comprehensive and efficient workflow for decodi
 
 # Build Instructions
 ## System Requirement
-We have tested NG-Scope on Ubuntu 16.04 and 22.04. To guarantee the performance, we strongly recommend installing NG-Scope on these versions of Ubuntu. If you have tested on other versions of Ubuntu, please let us know.
+We have tested NG-Scope on Ubuntu 16.04, 20.04 and 22.04. To guarantee the performance, we strongly recommend installing NG-Scope on these versions of Ubuntu. If you have tested on other versions of Ubuntu, please let us know.
 
 ## Essential Libraries Requirement
 1. For example, on Ubuntu 16.04, we can install the required libraries via the following command:  
@@ -109,11 +109,11 @@ disable_plot = false;          // .
 remote_enable = false;         // if True, NG-Scope is able to send DCI to remote clients.
 decode_single_ue = false;      // if True, NG-Scope only decodes DCI of UE with 9185 RNTI.
 
-rf_config0 = {                       // configuration of 1st RF Device
+rf_config0 = {                       // configuration of the 1st RF Device.
   rf_freq      = 2127500000L;
   N_id_2       = -1;
-  rf_args      = "serial=180015";
-  nof_thread   = 3;                  // represents that the number of
+  rf_args      = "serial=180015";    // represents the identifier of the 1st RF Device.
+  nof_thread   = 3;                  // represents that the number of DCI decoder is set to 3.
   disable_plot = true;
   log_dl       = true;
   log_ul       = true;
