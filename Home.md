@@ -81,10 +81,23 @@ make test
 2. Install NG-Scope:
 ```
 sudo make install
-sudo srsran_install_configs.sh
 ```
-
+Then call `srsran_install_configs.sh` script with either user or service as first parameter:
+```
+E.g. ./srsran_install_configs.sh user    // to install all config files to /root/.config/srsran
+E.g. ./srsran_install_configs.sh service // to install all config files to /etc/srsran
+```
 # Execution Instructions
-
-
+If you have installed the software suite in the previous step, you may just start NG-Scope with default parameters in the config file.
+```
+cd ngscope/src/
+```
+Then call `ngscope` script with mandatory and optional parameters:
+```
+./ngscope -c <Config File>         // [Mandatory] NG-Scope configuration file.
+./ngscope -s <SIB Output File>     // [Optional] Output file where the decoded SIB messages will be stored.
+./ngscope -o <DCI Output Folder>   // [Optional] Output folder where DCI logs will be stored.
+./ngscope -h                       // [Optional] Show this menu.
+```
+Note that the default config file is in `~/NG-Scope/ngscope/config/` folder after installation.
 # Configuration
