@@ -1,14 +1,6 @@
-- [Introduction](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/1.-Introduction)
-- [Build Instructions](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/2.-Build-Instructions)
-  * [System Requirement](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/2.-Build-Instructions#system-requirement)
-  * [Essential Libraries Requirement](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/2.-Build-Instructions#essential-libraries-requirement)
-  * [RF front-end Driver](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/2.-Build-Instructions#rf-front-end-driver)
-  * [NG-Scope Installation](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/2.-Build-Instructions#ng-scope-installation)
-- [Execution Instructions](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions)
-  * [Execution](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions#execution)
-  * [Configuration](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions#configuration)
 
 
+***Introduction ***
 NG-Scope is a versatile system designed to support the efficient decoding of control channels from multiple base stations. From a block-level processing perspective, data flows through NG-Scope as follows:
 
 1. Signal Reception and Synchronization: NG-Scope receives wireless signals from a cell and performs cell synchronization using the PSS and SSS signals transmitted by the corresponding base station. This process ensures accurate timing alignment with the cell's subframes.
