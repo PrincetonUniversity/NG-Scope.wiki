@@ -88,7 +88,7 @@ E.g. ./srsran_install_configs.sh user    // to install all config files to /root
 E.g. ./srsran_install_configs.sh service // to install all config files to /etc/srsran
 ```
 # Execution Instructions
-If you have installed the software suite in the previous step, you may just start NG-Scope with default parameters in the config file.
+If you have installed the software suite in the previous steps, you may just start NG-Scope with default parameters in the config file.
 ```
 cd ngscope/src/
 ```
