@@ -5,4 +5,5 @@
   * [RF front-end Driver](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/2.-Build-Instructions#rf-front-end-driver)
   * [NG-Scope Installation](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/2.-Build-Instructions#ng-scope-installation)
 - [Execution Instructions](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions)
-- [Configuration](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/4.-Configuration)
+  * [Execution](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions#execution)
+  * [Configuration](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions#configuration)
