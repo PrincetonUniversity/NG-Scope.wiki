@@ -101,3 +101,27 @@ Then call `ngscope` script with mandatory and optional parameters:
 ```
 Note that the default config file is in `~/NG-Scope/ngscope/config/` folder after installation.
 # Configuration
+Default configuration is done through the "config.cfg" file under the "config" folder.
+```
+nof_rf_dev = 1;                // represents that the number of RF Device in used is 1.
+rnti = 9185;                   // represents that the RNTI of UE is 9185.
+disable_plot = false;          // .
+remote_enable = false;         // if True, NG-Scope is able to send DCI to remote clients.
+decode_single_ue = false;      // if True, NG-Scope only decodes DCI of UE with 9185 RNTI.
+
+rf_config0 = {                       // configuration of 1st RF Device
+  rf_freq      = 2127500000L;
+  N_id_2       = -1;
+  rf_args      = "serial=180015";
+  nof_thread   = 3;
+  disable_plot = true;
+  log_dl       = true;
+  log_ul       = true;
+}
+
+dci_log_config = {
+  log_dl       = true;
+  log_ul       = false;
+  log_interval = 5;
+}
+```
