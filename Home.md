@@ -113,7 +113,7 @@ rf_config0 = {                       // configuration of 1st RF Device
   rf_freq      = 2127500000L;
   N_id_2       = -1;
   rf_args      = "serial=180015";
-  nof_thread   = 3;
+  nof_thread   = 3;                  // represents that the number of
   disable_plot = true;
   log_dl       = true;
   log_ul       = true;
