@@ -7,4 +7,4 @@
 - [Execution Instructions](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions)
   * [Execution](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions#execution)
   * [Configuration](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions#configuration)
-- [DCI logging]()
+- [DCI logging](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/4.-DCI-loging)
