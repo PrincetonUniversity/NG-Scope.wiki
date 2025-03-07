@@ -7,6 +7,6 @@
 - [Execution Instructions](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions)
   * [Execution](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions#execution)
   * [Configuration](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/3.-Execution-Instructions#configuration)
-- [DCI and PHICH logging](4.-Log-Output-Format)
+- [Output Log Format](4.-Log-Output-Format)
 - [ASN.1](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/6.-ASN.1)
 - [Cell Scanner](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/5.-Cell-Scanner)
