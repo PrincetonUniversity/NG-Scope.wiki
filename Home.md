@@ -10,4 +10,4 @@
 - [Output Log Format](4.-Log-Output-Format)
 - [ASN.1](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/6.-ASN.1)
 - [Cell Scanner](https://github.com/YaxiongXiePrinceton/NG-Scope/wiki/5.-Cell-Scanner)
-- [SCM Mode] (https://github.com/PrincetonUniversity/NG-Scope/wiki/7.-SCM-Mode)
+- [SCM Mode](https://github.com/PrincetonUniversity/NG-Scope/wiki/7.-SCM-Mode)
