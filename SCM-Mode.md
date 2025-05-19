@@ -1,0 +1,1 @@
+In SCM Mode, NG-Scope can scan all 4G cells around the USRP probe and perform several measurements for each cell, like Bandwidth, Tx power, RSRP, etc.
