@@ -18,3 +18,22 @@ In SCM Mode, NG-Scope will run until both SIB1 and SIB2 are decoded and outputs 
 "enb_id": "33962",
 "pdsch_reference_signal_power_dbm": "19"
 }
+
+
+Coupled with cellscanner, scripts provided in the "scm_scripts" folder can be used to list all cells that the USRP probe can hear, scan each of those cells for SIB1 and SIB2, and output measurements (including approximate location of the cell tower). Note that you would require a Google geo-location API key to access the location feature. 
+
+
+The following steps can be followed to perform this function:
+
+* Build NG-Scope
+* Copy the scripts in the "scm_scripts" folder into the "build/ngscope/src". Add the Google API-Key to the "generateSCMs.py" script. 
+> If the API-Key is not provided, the location of the cell tower will not be available at a default value of (LAT: -10000, LNG: -10000) is returned.
+* go to "build/cellscanner/source" and run the command: ./cellscanner "cell_scan_results.json" 1 <Region (0: All, 1: USA, 2: Europe)>
+> This will generate "cell_scan_results.json" containing a list of all the cells heard by the USRP probe.
+* Go to "build/ngscope/src" and run generateSCMs.py.
+> This script will cycle through all the cells detected by CellScanner and generate SCM measurements for each of them. Any config file required to run NG-Scope is internally generated. 
+
+
+
+
+
