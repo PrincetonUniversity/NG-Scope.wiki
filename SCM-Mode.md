@@ -34,6 +34,8 @@ The following steps can be followed to perform this function:
 > This script will cycle through all the cells detected by CellScanner and generate SCM measurements for each of them. Any config file required to run NG-Scope is internally generated. 
 
 
+Example output: 
 
+[{"frame_type": "FDD", "bandwidth": "5", "centerFreq": "1952.5", "lat": 40.3570019, "lng": -74.6540136, "accuracy": 1815.484, "mcc": "310", "mnc": "410", "tac": "781", "id": "8694451", "enb_id": "33962", "pdsch_reference_signal_power_dbm": "21"}, {"frame_type": "FDD", "bandwidth": "10", "centerFreq": "1960.0", "lat": 40.3538509, "lng": -74.6531421, "accuracy": 1446.869, "mcc": "310", "mnc": "260", "tac": "22246", "id": "11141897", "enb_id": "43523", "pdsch_reference_signal_power_dbm": "18"}
 
 
